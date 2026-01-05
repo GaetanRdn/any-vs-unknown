@@ -1,0 +1,36 @@
+{
+  "name": "angular-starter",
+  "private": true,
+  "packageManager": "pnpm@10.27.0",
+  "scripts": {
+    "ng": "ng",
+    "start:angular": "ng serve",
+    "start:api": "json-server --watch src/db.json --port 3000",
+    "start": "concurrently \"pnpm start:angular\" \"pnpm start:api\""
+  },
+  "dependencies": {
+    "@angular/animations": "^21.0.6",
+    "@angular/common": "^21.0.6",
+    "@angular/compiler": "^21.0.6",
+    "@angular/core": "^21.0.6",
+    "@angular/forms": "^21.0.6",
+    "@angular/platform-browser": "^21.0.6",
+    "@angular/router": "^21.0.6",
+    "rxjs": "^7.8.1",
+    "tslib": "^2.5.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.0.4",
+    "@angular/cli": "^21.0.4",
+    "@angular/compiler-cli": "^21.0.6",
+    "@tailwindcss/postcss": "^4.1.18",
+    "concurrently": "^9.2.1",
+    "jsdom": "^26.1.0",
+    "json-server": "1.0.0-beta.3",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}
